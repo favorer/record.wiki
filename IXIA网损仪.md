@@ -1,2 +1,3 @@
 IXIA网损仪
 http://wenku.baidu.com/link?url=fBCPSZuwk3PJeoQFMrEatCT4clryqVOXYM73XirTBiUp6vJ8jrxiXoUX262EFAB24Ep6-lO7QfNQpa7ODFq0PnW6KAiRXVCd38Tw5G7MOUW
+http://wenku.baidu.com/view/8485658b680203d8ce2f2460.html
