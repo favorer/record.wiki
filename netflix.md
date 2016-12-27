@@ -7,3 +7,5 @@ http://media.amazonwebservices.com/Netflix_Transition_to_a_Key_v3.pdf
 https://speakerdeck.com/search?utf8=%E2%9C%93&q=Netflix+bandwidth
 
 http://techblog.netflix.com/search?q=drop&updated-max=2013-01-28T10:05:00-08:00&max-results=20&start=23&by-date=false
+
+https://toutiao.io/posts/321701/app_preview
