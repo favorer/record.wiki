@@ -4,3 +4,7 @@ https://github.com/torvalds/linux
 https://groups.google.com/forum/#!forum/bbr-dev   
 https://patchwork.ozlabs.org/patch/671069/    
 https://github.com/google/bbr/blob/master/Documentation/bbr-quick-start.md  
+内核补丁  
+http://blog.chinaunix.net/uid-7295895-id-2230796.html  
+linux内核介绍
+http://blog.csdn.net/ljy1988123/article/details/51025298  
