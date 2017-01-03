@@ -1,3 +1,5 @@
+http://kb.cnblogs.com/page/554496/
+http://kb.cnblogs.com/page/553682/
 http://kernel.ubuntu.com/~kernel-ppa/mainline/  
 https://wiki.ubuntu.com/XenialXerus/ReleaseNotes?_ga=1.250004934.1966788578.1483414778#Linux_kernel_4.4  
 https://github.com/torvalds/linux  
@@ -8,3 +10,8 @@ https://github.com/google/bbr/blob/master/Documentation/bbr-quick-start.md
 http://blog.chinaunix.net/uid-7295895-id-2230796.html  
 linux内核介绍
 http://blog.csdn.net/ljy1988123/article/details/51025298  
+http://jensd.be/651/linux/linux-live-kernel-patching-with-kpatch-on-centos-7  
+http://m.blog.csdn.net/article/details?id=48727649  
+http://www.cnblogs.com/holens/p/3792136.html  
+http://vod.sjtu.edu.cn/help/Article_Print.asp?ArticleID=811
+
