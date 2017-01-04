@@ -14,4 +14,6 @@ http://jensd.be/651/linux/linux-live-kernel-patching-with-kpatch-on-centos-7
 http://m.blog.csdn.net/article/details?id=48727649  
 http://www.cnblogs.com/holens/p/3792136.html  
 http://vod.sjtu.edu.cn/help/Article_Print.asp?ArticleID=811
+http://blog.itpub.net/29519108/viewspace-1609557/
+
 
