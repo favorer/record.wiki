@@ -6,4 +6,10 @@ http://baike.baidu.com/view/26404.htm
 http://baike.baidu.com/view/4236.htm  
 https://www-uxsup.csx.cam.ac.uk/pub/doc/suse/suse9.3/suselinux-adminguide_en/cha.kernel.html
 https://www.novell.com/documentation/suse91/suselinux-adminguide/html/ch11.html  
-http://www.linuxidc.com/Linux/2012-03/56559.htm
+http://www.linuxidc.com/Linux/2012-03/56559.htm 
+http://baike.baidu.com/link?url=kNYeFvV2awts9sriGc4tbvDn-K-ksWqEVhmUNzdN_GoKUpNWvR0n3w9imQbH2FiXFLuI_TcdsjM9qvo-QvqYL_ 
+http://baike.baidu.com/link?url=9sDp5wWL1esvnrfF58e1SLQMerH0hIGlKB1bzxmYq1ldDLUWoqZ0bAe_5aCHSCnwgKDQKX6v0Z6lI9IXWKX8Pq  
+http://wiki.ubuntu.org.cn/Apt%E5%92%8Cdpkg%E5%BF%AB%E9%80%9F%E5%8F%82%E8%80%83  
+http://baike.baidu.com/view/36272.htm  
+http://baike.baidu.com/view/4651071.htm  
+http://os.51cto.com/art/201205/335040.htm  
