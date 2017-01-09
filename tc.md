@@ -1,3 +1,15 @@
 http://os.51cto.com/art/201410/455970.htm  
 http://os.51cto.com/art/201107/273443_all.htm  
-http://os.51cto.com/art/201412/460698.htm 
+http://os.51cto.com/art/201412/460698.htm  
+http://liwei.life/2016/02/05/cgroup_linux_network_traffic_control/  
+http://www.myexception.cn/internet/1914581.html  
+http://www.cnblogs.com/fsw-blog/p/4788036.html  
+http://bencane.com/2012/07/16/tc-adding-simulated-network-latency-to-your-linux-server/  
+http://cisco.dockerswitch.com/html/system/Linux/1338.html  
+http://wenku.baidu.com/view/b4d247563c1ec5da50e270dd.html?re=view  
+http://blog.chinaunix.net/uid-25266990-id-3839886.html  
+http://blog.163.com/lixuefeng19841223@126/blog/static/4895157620136865034378/  
+http://blog.sina.com.cn/s/blog_704836f40102vsuw.html  
+http://professor.blog.51cto.com/996189/1570778  
+
+
