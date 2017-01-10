@@ -12,5 +12,5 @@ http://blog.163.com/lixuefeng19841223@126/blog/static/4895157620136865034378/
 http://blog.sina.com.cn/s/blog_704836f40102vsuw.html  
 http://professor.blog.51cto.com/996189/1570778  
 Linux服务器上监控网络带宽的18个常用命令 http://os.51cto.com/art/201404/435279.htm  
-
+http://os.51cto.com/art/201101/241450.htm  
 
