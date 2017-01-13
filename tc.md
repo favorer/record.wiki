@@ -20,3 +20,4 @@ http://tldp.org/HOWTO/Traffic-Control-tcng-HTB-HOWTO/
 http://www.cnblogs.com/endsock/archive/2011/12/09/2281519.html  
 http://os.51cto.com/art/201006/203918.htm  
 http://blog.csdn.net/duanbeibei/article/details/41250029  
+http://manpages.ubuntu.com/manpages/trusty/man8/tc-netem.8.html  
