@@ -18,4 +18,4 @@ http://wenku.baidu.com/view/f02078db50e2524de5187e45.html
 http://www.tldp.org/HOWTO/html_single/Traffic-Control-HOWTO/  
 http://tldp.org/HOWTO/Traffic-Control-tcng-HTB-HOWTO/  
 http://www.cnblogs.com/endsock/archive/2011/12/09/2281519.html  
-
+http://os.51cto.com/art/201006/203918.htm  
