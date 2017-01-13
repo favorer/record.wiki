@@ -1,0 +1,1 @@
+http://www.ttlsa.com/docs/learn-python-the-hard-way/intro_zh.html
