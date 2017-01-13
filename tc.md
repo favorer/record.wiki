@@ -22,3 +22,4 @@ http://os.51cto.com/art/201006/203918.htm
 http://blog.csdn.net/duanbeibei/article/details/41250029  
 http://manpages.ubuntu.com/manpages/trusty/man8/tc-netem.8.html  
 http://lartc.org/  
+http://www.lartc.org/LARTC-zh_CN.GB2312.pdf 
