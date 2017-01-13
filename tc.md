@@ -14,4 +14,6 @@ http://professor.blog.51cto.com/996189/1570778
 Linux服务器上监控网络带宽的18个常用命令 http://os.51cto.com/art/201404/435279.htm  
 http://os.51cto.com/art/201101/241450.htm  
 http://www.ibm.com/developerworks/cn/linux/1412_xiehy_tc/  
+http://wenku.baidu.com/view/f02078db50e2524de5187e45.html  
+http://www.tldp.org/HOWTO/html_single/Traffic-Control-HOWTO/  
 
