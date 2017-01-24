@@ -1,0 +1,11 @@
+http://www.hwtrip.com/detail/3/5173.html
+http://www.hwtrip.com/detail/5/3475.html
+http://www.hwtrip.com/detail/1/461.html
+http://www.hwtrip.com/detail/6/2986.html
+http://www.hwtrip.com/detail/7/5207.html
+http://www.hwtrip.com/detail/4/3854.html
+http://www.hwtrip.com/detail/3/3853.html
+http://www.hwtrip.com/hotel/5033.html
+http://www.hwtrip.com/hotel/4989.html
+http://www.hwtrip.com/hotel/4998.html
+http://youlun.hwtrip.com/lines/2609.html
