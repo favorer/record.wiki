@@ -2,3 +2,4 @@ Cedexis、Conviva、Hola、IneoQuest、Nice People At Work 、SSIMWave、Swarmif
 http://www.grandenet.cn/documentation/grandenet-Documentation/grandenet-Internet.On.Steroids  
 http://aws.cheungwaikin.com/  
 https://bigdama.ait.ac.at/  
+http://www.dvac-scte.org/digital-video.pdf  
