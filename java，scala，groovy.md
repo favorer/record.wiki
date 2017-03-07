@@ -4,6 +4,7 @@ http://baike.baidu.com/item/%CE%BB%E6%BC%94%E7%AE%97/8019133?fr=aladdin
 集合初始化,Lambda与Stream,for推导式（python，scala，jshell repl）  
 http://blog.csdn.net/u013078669/article/details/52717142  
 http://www.importnew.com/17313.html  
+http://ifeve.com/stream/  
 http://www.reactive-streams.org/  
 http://www.jianshu.com/p/09b35a7152c1  
 https://gank.io/post/560e15be2dca930e00da1083  
