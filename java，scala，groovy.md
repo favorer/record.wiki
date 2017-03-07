@@ -37,6 +37,8 @@ http://wiki.jikexueyuan.com/project/reactor-2.0/34.html
 http://chenkangxian.iteye.com/blog/1753390  
 jdeps jlink jaotc  
 http://openjdk.java.net/jeps/286
+回调金字塔  
+http://nya.io/Node-js/promise-in-nodejs-get-rid-of-callback-hell/  
 
 
 
