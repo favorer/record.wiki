@@ -1,2 +1,3 @@
 bayesian inference 
-https://www.coursera.org/learn/machine-learning/
+https://www.coursera.org/learn/machine-learning/  
+https://www.microsoft.com/en-us/research/group/software-analytics/  
