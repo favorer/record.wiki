@@ -5,3 +5,6 @@ SurvivorRatio
 PrintTenuringDistribution  
 threshold 
 CMSInitiatingOccupancyFraction  
+https://www.zhihu.com/question/53613423  
+http://blog.csdn.net/yaowj2/article/details/7107818  
+http://www.cnblogs.com/amosli/p/3901794.html  
