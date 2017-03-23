@@ -10,3 +10,4 @@ java performance
 http://www.cnblogs.com/zhengyun_ustc/archive/2013/01/06/dumpanalysis.html  
 http://liudeh-009.iteye.com/blog/1584876  
 http://guafei.iteye.com/blog/1815222  
+http://www.ruanyifeng.com/blog/2015/03/react.html  
