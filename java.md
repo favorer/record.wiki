@@ -7,3 +7,5 @@ http://www.oracle.com/technetwork/articles/javase/monitoring-141801.html
 https://kenai.com/projects/btrace  
 java虚拟机规范
 java performance
+http://www.cnblogs.com/zhengyun_ustc/archive/2013/01/06/dumpanalysis.html  
+http://liudeh-009.iteye.com/blog/1584876  
