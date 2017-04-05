@@ -15,5 +15,8 @@ http://m.blog.csdn.net/article/details?id=48727649
 http://www.cnblogs.com/holens/p/3792136.html  
 http://vod.sjtu.edu.cn/help/Article_Print.asp?ArticleID=811
 http://blog.itpub.net/29519108/viewspace-1609557/  
-http://blog.chinaunix.net/uid-26000296-id-4208526.html 
+http://blog.chinaunix.net/uid-26000296-id-4208526.html  
+http://man.chinaunix.net/linux/mandrake/101/zh_cn/Command-Line.html/index.html  
+https://zhidao.baidu.com/question/1543357942026191587.html  
+
 
