@@ -15,5 +15,14 @@ http://web.jobbole.com/89811/
 http://web.jobbole.com/86734/  
 http://web.jobbole.com/83507/  
 http://www.tuicool.com/articles/UfqiQvf  
+http://ifeve.com/jd-detail/  
+http://ifeve.com/jd-read-service/  
+http://chuansong.me/n/2789314  
+https://juejin.im/entry/57036507c4c97100591eb51e  
+http://www.csdn.net/article/2015-01-15/2823577  
+http://www.oschina.net/translate/fantastic-front-end-performance  
+http://ifeve.com/from-javaeye-cpu-cache/  
+http://ifeve.com/ali-think-21/  
+http://www.wufangbo.com/6871-2/  
 
 
