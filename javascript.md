@@ -25,4 +25,5 @@ http://ifeve.com/from-javaeye-cpu-cache/
 http://ifeve.com/ali-think-21/  
 http://www.wufangbo.com/6871-2/  
 http://web.jobbole.com/91025/  
+http://www.tuicool.com/articles/yqIj6fn  
 
