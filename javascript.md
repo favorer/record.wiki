@@ -28,3 +28,4 @@ http://web.jobbole.com/91025/
 http://www.tuicool.com/articles/yqIj6fn  
 https://speakerdeck.com/keelii/qian-duan-,gai-bian-front%5Bnil%5Dend-makes-change  
 http://www.tuicool.com/articles/FJFzIzR  
+https://github.com/nicejade/Front-end-tutorial  
