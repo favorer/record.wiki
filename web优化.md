@@ -4,6 +4,7 @@ http://www.cnblogs.com/sharpxiajun/p/4300441.html
 http://www.jianshu.com/p/32d7c3d9fd0f  
 http://imweb.io/topic/55c6f9bac222e3af6ce235b9  
 http://web.jobbole.com/82997/  
+http://www.alloyteam.com/2016/03/discussion-on-web-caching/  
 
 
 分级缓存
