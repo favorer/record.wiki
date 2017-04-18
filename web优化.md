@@ -11,8 +11,18 @@ http://www.infotech.ac.cn/fileup/PDF/20110704.pdf
 https://read01.com/d60j4Q.html  
 http://lxwei.github.io/posts/%E9%AB%98%E6%80%A7%E8%83%BDWeb%E7%BC%93%E5%AD%98%E6%B5%85%E6%9E%90.html  
 https://yq.aliyun.com/articles/8530?spm=5176.8067842.tagmain.6.POoPOY  
+http://linux.vbird.org/linux_server/0420squid.php  
+区域内容懒加载：图片懒加载，图片预加载。
+http://www.haorooms.com/post/js_jquery_lazyload_viewload  
+http://www.haorooms.com/post/html5_localstorage  
+http://www.cnblogs.com/vajoy/p/4263291.html 
+http://www.jianshu.com/p/4876a4fe7731   
+图片分级加载：分级分块加载；图片按照分辨率、质量、锐化和格式四个维度进行不同的组合，使产生不同的衍生文件
+http://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=203394618&idx=1&sn=58b05aaf205b20c361935a02282392d9&scene=23&srcid=0604MsP7tTbo6cELNNdVYQ9O#rd  
+http://www.jianshu.com/p/4aa12557c0b5  
+js/css分解和压缩：
+http://www.haorooms.com/post/qd_grunt_cssjs  
+http://developer.51cto.com/art/201105/264442.htm  
+http://developer.51cto.com/art/201106/269652.htm  
 
-区域内容懒加载
-图片分级加载
-js/css分解和压缩
 内容压缩传输
