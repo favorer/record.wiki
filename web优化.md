@@ -25,4 +25,5 @@ http://www.haorooms.com/post/qd_grunt_cssjs
 http://developer.51cto.com/art/201105/264442.htm  
 http://developer.51cto.com/art/201106/269652.htm  
 
-内容压缩传输
+内容压缩传输  
+网络优化：长连接，域名收敛  
