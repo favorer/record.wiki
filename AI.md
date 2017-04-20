@@ -16,3 +16,6 @@ http://tech.163.com/16/1123/09/C6I2UN8800097U9G.html
 http://www.cyzone.cn/article/13703.html  
 https://www.sohu.com/a/133496288_473283  
 http://datamarket.atman360.com/  
+
+http://blog.jobbole.com/86799/  
+https://tianchi.aliyun.com/  
