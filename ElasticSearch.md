@@ -9,3 +9,5 @@ http://dockone.io/article/505
 http://www.360doc.com/content/16/1130/15/20284327_610764604.shtml  
 http://www.360doc.com/content/16/0211/16/30278942_533800567.shtml  
 http://chuansong.me/n/2298973  
+http://chuansong.me/n/1579130552125  
+http://www.primeton.com/read.php?id=2362&his=1  
