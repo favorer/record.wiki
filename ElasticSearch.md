@@ -5,3 +5,7 @@ http://www.36dsj.com/archives/24852
 http://tech.youzan.com/search-engine1/  
 https://kibana.logstash.es/content/  
 http://elasticsearch.cn/question/609  
+http://dockone.io/article/505  
+http://www.360doc.com/content/16/1130/15/20284327_610764604.shtml  
+http://www.360doc.com/content/16/0211/16/30278942_533800567.shtml  
+http://chuansong.me/n/2298973  
