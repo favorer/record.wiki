@@ -14,3 +14,8 @@ http://www.primeton.com/read.php?id=2362&his=1
 http://blog.oneapm.com/apm-tech/234.html  
 http://www.csdn.net/article/2015-10-29/2826086  
 https://lyfeyaj.com/2015/01/20/awesome-development-resources/  
+http://www.infoq.com/cn/articles/kugou-big-data-platform-restructure  
+http://jackwxh.blog.51cto.com/2850597/1899802  
+http://www.infoq.com/cn/news/2015/10/aws-well-architected-framework  
+http://www.tuicool.com/articles/f6Jvmy2  
+http://www.infoq.com/cn/news/2015/04/druid-data  
