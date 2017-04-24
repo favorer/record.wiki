@@ -5,4 +5,5 @@ http://blog.csdn.net/biaobiaoqi/article/details/6971485
 http://www.jmatrix.org/jvm/397.html  
 http://www.jmatrix.org/jvm/158.html  
 http://www.jmatrix.org/jvm/1196.html  
-
+http://javatar.iteye.com/blog/814426  
+http://rejoy.iteye.com/blog/1627405  
