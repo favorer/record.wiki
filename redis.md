@@ -6,3 +6,4 @@ http://www.cnblogs.com/zhoujinyi/p/5569462.html
 http://blog.csdn.net/pi9nc/article/details/17719737  
 http://blog.csdn.net/pi9nc/article/details/17719713  
 http://redisbook.readthedocs.io/en/latest/internal/aof.html  
+http://www.cnblogs.com/huangxincheng/category/755864.html  
