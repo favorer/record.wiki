@@ -38,6 +38,6 @@ Hofstadter,Douglas.Godel,Escher,Bach:An Eternal Golden Braid,Basic Books,1999. �
 B.Kernighan and D.Ritchie.The C Programming Language.Prentice Hall,1988.
 Peter Vom der Linden.Expert C.Programming.  
 * 站点  
-[Kernel Traffic](www.kerneltraffic.org),[Linux Weekly News](www.lwn.net),[Kernel Newbies](www.kernelnewbies.org),[官网](www.kernerl.org),[kernelTrap新闻访谈](www.kerneltrap.org),[OSNews](www.osnews.com),[勘误](tech9.net/rml/kernel_book),[内核学习和实践](http://www.kenenltravel.net)
+[Kernel Traffic](www.kerneltraffic.org),[Linux Weekly News](www.lwn.net),[Kernel Newbies](www.kernelnewbies.org),[官网](www.kernerl.org),[kernelTrap新闻访谈](www.kerneltrap.org),[OSNews](www.osnews.com),[勘误](tech9.net/rml/kernel_book),[内核学习和实践](http://www.kerneltravel.net)
 
 
