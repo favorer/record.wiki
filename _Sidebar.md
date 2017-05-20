@@ -26,6 +26,8 @@
       * [[mat|eclipse-mat]]
 	  * [[ElasticSearch|ElasticSearch]]
 	* [[GC|gc]]
+  * 分布式 
+    * [[分布式事务|DistTranc]]
   * 算法
     * [[hash|hash]]
   * 监控
