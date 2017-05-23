@@ -23,7 +23,6 @@
 	  * 编译
 	    * [[Antlr|Antlr]]
 	  * [[命令行解析|cmd]]
-	    * [[Antlr|Antlr]]
 	* 工具
       * [[mat|eclipse-mat]]
 	  * [[ElasticSearch|ElasticSearch]]
