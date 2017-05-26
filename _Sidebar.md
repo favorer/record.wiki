@@ -44,5 +44,8 @@
   * 数据库
     * [[jdbc|jdbc]]  
     * [[oracle|Oracle]]
+  * 读书
+    * [[交流管理类|managebook]]
+    * [[技术类|techbook]]
 
 todo： java，scala，groovy
