@@ -7,3 +7,5 @@ http://blog.csdn.net/laurecn/article/details/409747
 《卓有成效的管理者》  
 
 《超越金融》,奥卡姆剃刀定律,  
+香港大学推荐的50本书电子版  
+
