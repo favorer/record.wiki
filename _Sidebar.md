@@ -25,6 +25,8 @@
 	    * [[Antlr|Antlr]]
 	  * [[命令行解析|cmd]]
 	  * [[地理|geo]]
+          * 大数据/云
+            * [[集群管理|clusterManage]]
 	* 工具
       * [[mat|eclipse-mat]]
 	  * [[ElasticSearch|ElasticSearch]]
