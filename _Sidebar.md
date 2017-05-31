@@ -17,6 +17,7 @@
 	  * [[IXIA网损仪|IXIA网损仪]]
   * java
     * [[Java 虚拟机工具接口JVMTI|jvmti]] 
+    * [[jni|jni]]
     * 框架
 	  * 常用
 	    * [[guava|guava]]
