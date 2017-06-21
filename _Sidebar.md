@@ -55,5 +55,6 @@
     * [[交流管理类|managebook]]
     * [[技术类|techbook]]
     * [[mooc|mooc]]
+  * [[运维|devops]]
 
 todo： java，scala，groovy
