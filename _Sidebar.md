@@ -17,6 +17,7 @@
     * 测试
       * [[IXIA网损仪|IXIA网损仪]]
   * [[serverless|serverless]]
+  * [[scala|scala_lang]]
   * java
     * [[Java 虚拟机工具接口JVMTI|jvmti]] 
     * [[jni|jni]]
