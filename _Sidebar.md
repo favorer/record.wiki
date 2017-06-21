@@ -56,6 +56,7 @@
     * [[交流管理类|managebook]]
     * [[技术类|techbook]]
     * [[mooc|mooc]]
+    * [[ui|uibook]]
   * [[运维|devops]]
   * [[数据治理|metaframe]]
 
