@@ -6,4 +6,5 @@ zuora
 https://twitter.github.io/scala_school/zh_cn/advanced-types.html
 参考这个：F-界多态性  
 RxJava  
-Kotlin,scala native
+Kotlin,scala native  
+http://www.jianshu.com/p/3a154ca6800f  
