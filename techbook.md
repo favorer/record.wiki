@@ -2,3 +2,4 @@
 《软件架构》白书  
 http://study.163.com/plan/planIntroduction.htm?id=272067#/planDetail  
 [分布式系统设计模式 汪源 网易](https://wenku.baidu.com/view/c2771c10a76e58fafab00398.html)  
+zuora
