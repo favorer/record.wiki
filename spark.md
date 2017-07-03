@@ -1,1 +1,3 @@
 https://clouddrive-dgg.huawei.com/preview/qview/8438ebbebf55be038d9e5d71216084ac?fileSize=13004691&name=Scale%20up%20Spark%20SQL%20with%20Native%20Compilation%20and%20set%20your%20Data%20on%20Fire.pdf&url=https://clouddrive-dgg.huawei.com/api/dg95AE3C385DDEA8E14EAE23CA0E8C334F052C3340B4AAD170EBAF6C5D/8438ebbebf55be038d9e5d71216084ac/Scale%20up%20Spark%20SQL%20with%20Native%20Compilation%20and%20set%20your%20Data%20on%20Fire.pdf  
+
+https://clouddrive-dgg.huawei.com/preview/qview/9e9cd1ee58e329cab7e2e5ae2ce88131?fileSize=1887297&name=high%20performance%20managed%20languages.pdf&url=https://clouddrive-dgg.huawei.com/api/dgE32678AA809A6D2B91CFBF44615E0FEE805CA5C82081BBEAC4147CB5/9e9cd1ee58e329cab7e2e5ae2ce88131/high%20performance%20managed%20languages.pdf
