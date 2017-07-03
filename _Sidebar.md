@@ -38,6 +38,7 @@
     * [[ElasticSearch|ElasticSearch]]
     * [[gradle|gradle]]
     * [[GC|gc]]
+    * [[spark|spark]]
   * 分布式 
     * [[分布式事务|DistTranc]]
   * 算法
