@@ -1,0 +1,1 @@
+[细聊分布式ID生成方法](http://chuansong.me/n/2459549)
