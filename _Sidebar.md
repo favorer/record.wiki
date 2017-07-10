@@ -44,6 +44,7 @@
   * 分布式 
     * [[分布式事务|DistTranc]]
     * [[分布式任务|DistTask]]
+    * [[分布式id|DistId]]
   * 算法
     * [[hash|hash]]
   * [[监控|jiankong]]
