@@ -44,7 +44,7 @@
     * [[分布式事务|DistTranc]]
   * 算法
     * [[hash|hash]]
-  * 监控
+  * [[监控|jiankong]]
     * [[sigar|sigar]]
     * [[Open-Falcon|OpenFalcon]]
     * [[Cacti|Cacti]]
