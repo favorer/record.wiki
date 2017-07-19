@@ -68,6 +68,7 @@ http://www.cocoachina.com/
     * [[mooc|mooc]]
     * [[ui|uibook]]
   * [[运维|devops]]
+  * [[开源|opensource]]
   * [[数据治理|metaframe]]
 
 todo： java，scala，groovy
