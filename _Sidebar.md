@@ -1,6 +1,7 @@
   * [[Introduction|Home]]
 http://www.cocoachina.com/
   * [[常用站点|sites]]
+  * [[技能|skills]]
   * [[人工智能|AI]]
     * [[Using/avoiding null|UsingAndAvoidingNullExplained]]
       * [[Optional|UsingAndAvoidingNullExplained#optional]]
