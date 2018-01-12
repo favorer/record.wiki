@@ -1,4 +1,5 @@
   * [[Introduction|Home]]
+  * [[知识地图|knmap]]
 http://www.cocoachina.com/
   * [[常用站点|sites]]
   * [[技能|skills]]
