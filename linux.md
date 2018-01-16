@@ -19,4 +19,6 @@ http://blog.chinaunix.net/uid-26000296-id-4208526.html
 http://man.chinaunix.net/linux/mandrake/101/zh_cn/Command-Line.html/index.html  
 https://zhidao.baidu.com/question/1543357942026191587.html  
 
+http://blog.csdn.net/taiyang1987912/article/details/39995967  
+
 
