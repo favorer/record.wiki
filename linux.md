@@ -20,5 +20,5 @@ http://man.chinaunix.net/linux/mandrake/101/zh_cn/Command-Line.html/index.html
 https://zhidao.baidu.com/question/1543357942026191587.html  
 
 http://blog.csdn.net/taiyang1987912/article/details/39995967  
-
+[[性能|http://blog.csdn.net/taiyang1987912/article/details/43457419]]
 
